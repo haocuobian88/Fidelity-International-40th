@@ -1,10 +1,10 @@
-# 富達學院活動系統（原始程式）
+# 正式網站已部署至 Cloudflare
 
-本目錄為獨立的 Python 活動網站，包含簽到、棒球抽獎、照片牆、照片上傳與服裝票選。原邀請函仍在儲存庫根目錄，未變更。
+正式網址：https://fidelity-academy-event.haocuobian88.workers.dev
 
-GitHub Pages 僅能提供靜態內容，本目錄不是可直接使用的線上投票網址。完整功能需 Python 主機與持久化資料卷。可用 Dockerfile 建置，掛載 `/data` 並設定至少16字元的 `ADMIN_PASSWORD`、HTTPS 及 `PUBLIC_SITE_URL`。正式資料庫與照片需另行安全遷移。
+後端為 Workers＋SQLite-backed Durable Object，照片存獨立R2。請以 [Cloudflare部署文件](cloudflare/README.md) 為正式環境說明。下方保留Python本機版與歷史操作說明；其中localhost網址、示範登入與「尚未部署」敘述只適用早期本機版。
 
-本儲存庫不包含正式人員名單、投票碼、管理密碼、資料庫或現場上傳照片。
+GitHub不包含正式名單、投票碼、密碼或資料庫。原婚禮網站及原邀請函未變更。
 
 # Fidelity Academy 學院穿搭票選
 

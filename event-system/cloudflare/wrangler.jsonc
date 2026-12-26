@@ -1,0 +1,12 @@
+{
+  "name": "fidelity-academy-event",
+  "account_id": "b0391735f229a5f48509be2c4fe7b5a0",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {"directory":"../public","binding":"ASSETS","run_worker_first":true},
+  "durable_objects":{"bindings":[{"name":"EVENT","class_name":"AcademyEvent"}]},
+  "migrations":[{"tag":"v1","new_sqlite_classes":["AcademyEvent"]}],
+  "r2_buckets":[{"binding":"PHOTOS","bucket_name":"fidelity-academy-event-photos"}],
+  "observability":{"enabled":false}
+}
